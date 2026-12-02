@@ -1,5 +1,5 @@
 {% set name = "openvino-telemetry" %}
-{% set version = "2026.5.0" %}
+{% set version = "2026.5.1" %}
 {% set python_min = "3.8" %}
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name.replace('-', '_') }}-{{ version }}.tar.gz
-  sha256: e9bb1915bab32d824e8f0d28e62d03060d55ab16ca2f83b1c41c10988858da10
+  sha256: 52524b9c3b483c2fa78c9d542f4a181f26edeef6a07a21d0690a91e4eb7da1aa
 
 build:
   number: 0
